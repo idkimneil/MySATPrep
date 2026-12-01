@@ -4,10 +4,6 @@
     "app": {
       "root": ".",
       "framework": "nextjs"
-    },
-    "student-qb-scripts": {
-      "root": "student-qb-scripts",
-      "runtime": "python"
     }
   },
   "rewrites": [
